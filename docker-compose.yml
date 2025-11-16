@@ -5,7 +5,7 @@ services:
     build: ./backend
     container_name: erp-backend
     ports:
-      - "3000:3000"
+      - "3009:3009"
     env_file:
       - ./backend/.env
     volumes:
@@ -18,7 +18,7 @@ services:
     build: ./frontend
     container_name: erp-frontend
     ports:
-      - "5174:5174"
+      - "3010:3010"
     env_file:
       - ./frontend/.env
     volumes:
